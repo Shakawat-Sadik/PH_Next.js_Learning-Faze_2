@@ -1,5 +1,4 @@
 import { Card } from "@heroui/react";
-import Link from "next/link";
 
 const Product = ({ product, children }) => {
   const {

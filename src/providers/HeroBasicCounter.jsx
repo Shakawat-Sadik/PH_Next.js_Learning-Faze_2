@@ -1,6 +1,6 @@
 "use client";
 import { Card } from "@heroui/react";
-import { Button, ButtonGroupSeparator } from "@heroui/react";
+import { Button } from "@heroui/react";
 import { ButtonGroup } from "@heroui/react";
 import { useState } from "react";
 
@@ -12,7 +12,6 @@ const HeroBasicCounter = ({variant, digit}) => {
         <Button onClick={() => {setCount(count => count+1)}} variant={variant}>
           Increase
         </Button>
-        <ButtonGroupSeparator></ButtonGroupSeparator>
         <Button onClick={() => {setCount(count => count === 0? 0 : count-1)}} variant={variant}>
           Decrease
         </Button>
